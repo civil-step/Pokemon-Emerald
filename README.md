@@ -69,4 +69,3 @@ This repository is intended for educational, nostalgic, and informational discus
 All Pokémon names, characters, and trademarks belong to their respective owners, including :contentReference[oaicite:0]{index=0} and :contentReference[oaicite:1]{index=1}.
 ```
 
-If you want, I can also turn this into a **Steam viral post set or SEO GitHub repo series for all Pokémon games**.
